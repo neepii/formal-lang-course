@@ -21,14 +21,10 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Set up ANTLR4
-        uses: siacodelabs/setup-antlr4@v2
-
       - name: Generate ANTLR files
-        env:
-          ANTLR4_TOOLS_ANTLR_VERSION: '4.13.2'
-        run:
-          antlr4 -Dlanguage=Python3 -o project/library/interpretator/generated -Xexact-output-dir project/library/interpretator/QueryLang.g4
+        run: |
+          curl -O https://www.antlr.org/download/antlr-4.13.1-complete.jar
+          java -jar antlr-4.13.1-complete.jar -Dlanguage=Python3 -o project/library/interpretator/generated -Xexact-output-dir project/library/interpretator/QueryLang.g4
 
       - name: Sync dependencies
         run: rye sync
