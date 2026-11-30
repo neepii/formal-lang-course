@@ -3,8 +3,6 @@ from antlr4 import (
     InputStream,
     CommonTokenStream,
 )
-from antlr4.tree.Trees import Trees
-from antlr4.error.ErrorListener import ErrorListener
 from .generated.QueryLangParser import QueryLangParser
 from .generated.QueryLangLexer import QueryLangLexer
 
