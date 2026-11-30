@@ -1,7 +1,7 @@
 grammar QueryLang;
 
 prog
-    : stmt*
+    : stmt* EOF
     ;
 
 stmt
