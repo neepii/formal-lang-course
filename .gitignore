@@ -148,3 +148,10 @@ _minted-presentation/
 
 # MacOS
 .DS_Store
+
+# ANTLR generated files
+*.tokens
+*.interp
+QueryLangListener*
+QueryLangLexer*
+QueryLangParser*
