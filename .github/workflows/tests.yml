@@ -21,6 +21,9 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Set up ANTLR4
+        uses: siacodelabs/setup-antlr4@v2
+
       - name: Generate ANTLR files
         env:
           ANTLR4_TOOLS_ANTLR_VERSION: '4.13.2'
