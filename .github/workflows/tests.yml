@@ -21,6 +21,12 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Generate ANTLR files
+        env:
+          ANTLR4_TOOLS_ANTLR_VERSION: '4.13.2'
+        run:
+          antlr4 -Dlanguage=Python3 -o project/library/interpretator/generated project/library/interpretator/QueryLang.g4
+
       - name: Sync dependencies
         run: rye sync
 
