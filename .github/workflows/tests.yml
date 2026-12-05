@@ -21,6 +21,11 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Generate ANTLR files
+        run: |
+          curl -O https://www.antlr.org/download/antlr-4.13.1-complete.jar
+          java -jar antlr-4.13.1-complete.jar -Dlanguage=Python3 -o project/library/interpretator/generated -Xexact-output-dir project/library/interpretator/QueryLang.g4
+
       - name: Sync dependencies
         run: rye sync
 
