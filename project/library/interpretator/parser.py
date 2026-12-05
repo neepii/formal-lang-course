@@ -14,7 +14,6 @@ from .generated.QueryLangListener import QueryLangListener
 
 
 class HasErrorListener(ErrorListener):
-
     def __init__(self):
         self.has_error = False
 
@@ -23,7 +22,6 @@ class HasErrorListener(ErrorListener):
 
 
 class ProgramTextListener(QueryLangListener):
-
     def __init__(self):
         super().__init__()
         self.tokens = []
